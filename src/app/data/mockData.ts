@@ -197,10 +197,10 @@ export const mockReviews: Review[] = [
 
 // Product categories
 export const categories = [
-  { name: 'Audio', count: 3 },
-  { name: 'Wearables', count: 1 },
-  { name: 'Computers', count: 1 },
-  { name: 'Mobile', count: 1 },
-  { name: 'Cameras', count: 1 },
-  { name: 'Gaming', count: 1 }
+  { name: 'Audio', count: 3, image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800' },
+  { name: 'Wearables', count: 1, image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800' },
+  { name: 'Computers', count: 1, image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800' },
+  { name: 'Mobile', count: 1, image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800' },
+  { name: 'Cameras', count: 1, image: 'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800' },
+  { name: 'Gaming', count: 1, image: 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800' }
 ];

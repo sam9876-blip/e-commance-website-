@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { Facebook, Twitter, Instagram, Youtube, Mail } from 'lucide-react';
+import { Facebook, Twitter, Instagram, Youtube, Mail, Phone } from 'lucide-react';
 import logo from '../assets/logo.png';
 
 export function Footer() {
@@ -60,11 +60,18 @@ export function Footer() {
 
           {/* Support */}
           <div>
-            <h3 className="font-semibold text-gray-900 dark:text-white mb-4">Support</h3>
-            <ul className="space-y-2">
+            <h3 className="font-semibold text-gray-900 dark:text-white mb-4">Support & Contact</h3>
+            <ul className="space-y-3">
               <li>
-                <a href="#" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm">
-                  Contact Us
+                <a href="mailto:isackkibet97@gmail.com" className="flex items-center space-x-2 text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm">
+                  <Mail className="w-4 h-4" />
+                  <span>isackkibet97@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:0759008293" className="flex items-center space-x-2 text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm">
+                  <Phone className="w-4 h-4" />
+                  <span>0759008293</span>
                 </a>
               </li>
               <li>
@@ -107,7 +114,7 @@ export function Footer() {
         <div className="border-t border-gray-200 dark:border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-600 dark:text-gray-400 text-sm">
-              © 2026 EcomShop. All rights reserved.
+              © 2026 EcomShop. All rights reserved. | made by isack kibet
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a href="#" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm">
