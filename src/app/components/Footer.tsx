@@ -10,7 +10,15 @@ export function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center mb-4">
-              <img src={logo} alt="EcomShop Logo" className="h-40 w-auto" />
+              <div className="relative p-[3px] rounded-full bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 shadow-lg">
+                <div className="w-12 h-12 rounded-full bg-white dark:bg-gray-900 flex items-center justify-center overflow-hidden">
+                  <img
+                    src={logo}
+                    alt="EcomShop Logo"
+                    className="w-10 h-10 object-contain rounded-full"
+                  />
+                </div>
+              </div>
             </div>
             <p className="text-gray-600 dark:text-gray-400 text-sm">
               Your trusted destination for premium tech products and accessories.

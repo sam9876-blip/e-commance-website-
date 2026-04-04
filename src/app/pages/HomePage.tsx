@@ -66,9 +66,9 @@ export function HomePage() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { image: '/custom-icon.png', title: 'Free Shipping', desc: 'On orders over $100' },
-              { image: '/secure-payment-icon.png', title: 'Secure Payment', desc: '100% protected' },
-              { image: '/support-icon.png', title: '24/7 Support', desc: 'Dedicated support' },
+              { icon: Truck, title: 'Free Shipping', desc: 'On orders over $100' },
+              { icon: Shield, title: 'Secure Payment', desc: '100% protected' },
+              { icon: Headphones, title: '24/7 Support', desc: 'Dedicated support' },
               { icon: Star, title: 'Best Quality', desc: 'Premium products' }
             ].map((feature, index) => (
               <motion.div
@@ -79,15 +79,9 @@ export function HomePage() {
                 viewport={{ once: true }}
                 className="flex flex-col items-center text-center p-6 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
               >
-                {feature.image ? (
-                  <div className="w-40 h-40 mb-4 flex items-center justify-center">
-                    <img src={feature.image} alt={feature.title} className="w-full h-full object-contain" />
-                  </div>
-                ) : (
-                  <div className="w-16 h-16 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/30 dark:to-purple-900/30 rounded-full flex items-center justify-center mb-4">
-                    {feature.icon && <feature.icon className="w-8 h-8 text-blue-600 dark:text-blue-400" />}
-                  </div>
-                )}
+                <div className="w-16 h-16 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/30 dark:to-purple-900/30 rounded-full flex items-center justify-center mb-4">
+                  {feature.icon && <feature.icon className="w-8 h-8 text-blue-600 dark:text-blue-400" />}
+                </div>
                 <h3 className="font-semibold text-lg mb-2 text-gray-900 dark:text-white">{feature.title}</h3>
                 <p className="text-gray-600 dark:text-gray-400 text-sm">{feature.desc}</p>
               </motion.div>

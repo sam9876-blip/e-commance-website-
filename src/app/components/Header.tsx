@@ -28,7 +28,15 @@ export function Header() {
         <div className="flex items-center justify-between py-4">
           {/* Logo */}
           <Link to="/" className="flex items-center group">
-            <img src={logo} alt="EcomShop Logo" className="h-40 w-auto" />
+            <div className="relative p-[3px] rounded-full bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 shadow-lg group-hover:shadow-purple-300/50 transition-shadow duration-300">
+              <div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-white dark:bg-gray-900 flex items-center justify-center overflow-hidden">
+                <img
+                  src={logo}
+                  alt="EcomShop Logo"
+                  className="w-10 h-10 md:w-12 md:h-12 object-contain rounded-full group-hover:scale-110 transition-transform duration-300"
+                />
+              </div>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}
