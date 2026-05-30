@@ -1,11 +1,33 @@
+# E-commerce Website Development
 
-  # E-commerce website development
+A modern e-commerce platform built with React, Vite, and Tailwind CSS.
 
-  This is a code bundle for E-commerce website development.
+## Live Demo
 
-  ## Running the code
+Check out the live site: [ecommercewebsitedevelopment-f5ac.vercel.app](https://ecommercewebsitedevelopment-f5ac.vercel.app/)
 
-  Run `npm i` to install the dependencies.
+## Tech Stack
 
-  Run `npm run dev` to start the development server.
+- **React 18** — UI library
+- **Vite 6** — Build tool and dev server
+- **Tailwind CSS v4** — Utility-first CSS framework
+- **MUI 7** & **Radix UI** — Component libraries
+- **React Router 7** — Client-side routing
+- **Recharts** — Data visualization
+- **Framer Motion** — Animations
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## Build
+
+```bash
+npm run build
+```
   
